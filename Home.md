@@ -14,5 +14,5 @@ In other words, if your application demands a very large scale, distributed syst
 **Tight Coupling**
 Objects and are usually highly dependent on each other's interfaces. When we change one object in a tightly coupled application often it requires changes to a number of other objects. There is no problem in a small application we can easily identify the change. But in the case of a large applications these inter-dependencies are not always known by every consumer or other developers or there is many chance of future changes.
 
-**Loose Coupling **
+**Loose Coupling**
 Loose coupling is a design strategy which allows us to reduce the inter-dependencies between components of a system with the goal of reducing the risk that changes in one component will require changes in any other component.make it more maintainable, and makes the entire framework more stable. 
