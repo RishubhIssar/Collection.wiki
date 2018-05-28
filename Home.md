@@ -16,3 +16,11 @@ Objects and are usually highly dependent on each other's interfaces. When we cha
 
 **Loose Coupling**
 Loose coupling is a design strategy which allows us to reduce the inter-dependencies between components of a system with the goal of reducing the risk that changes in one component will require changes in any other component.make it more maintainable, and makes the entire framework more stable. 
+
+**3) Java Singleton**
+Singleton pattern restricts the instantiation of a class and ensures that only one instance of the class exists in the java virtual machine.
+
+To implement Singleton pattern, we have different approaches but all of them have following common concepts.
+- Private constructor to restrict instantiation of the class from other classes.
+- Private static variable of the same class that is the only instance of the class.
+- Public static method that returns the instance of the class, this is the global access point for outer world to get the instance of the singleton class.
